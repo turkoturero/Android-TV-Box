@@ -1335,7 +1335,19 @@ https://ott.djdoolky76.io/api/streams/6/manifest.m3u8?token=eyJhbGciOiJIUzI1NiIs
 http://line.krishka.xyz:80/live/berzantatli/527C93/63514.ts 
 
 #EXTINF:-1 tvg-id="63481" tvg-name="Nat Geo Wild HD" tvg-logo="https://img.logo-cdn.cc/natgeowild.png" group-title="World TV", Nat Geo Wild HD
-http://line.krishka.xyz:80/live/berzantatli/527C93/63481.ts 
+http://line.krishka.xyz:80/live/berzantatli/527C93/63481.ts
+
+#EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD",Korean Central Television (1080p)
+https://live.koryocdn.org/kctv/index.m3u8
+
+#EXTINF:-1 tvg-id="SportsTelevision.kp@HD",Sports Television (1080p)
+https://live.koryocdn.org/sports/index.m3u8
+
+#EXTINF:-1 tvg-id="RyongnamsanTelevision.kp@HD",Ryongnamsan Television (1080i)
+https://live.koryocdn.org/ryongnamsan/index.m3u8
+
+#EXTINF:-1 tvg-id="MansudaeTelevision.kp@HD",Mansudae Television (1080i)
+https://live.koryocdn.org/mansudae/index.m3u8
 
 **********FM Radio**********
 
