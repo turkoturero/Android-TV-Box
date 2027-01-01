@@ -1347,7 +1347,7 @@ https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/403/403.mpd
 http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=1116481&extension=ts&play_token=DkSTzgyiJh
 
 #EXTINF:-1 tvg-id="Star.Movies.in" tvg-logo="https://github.com/djdoolky76/tv-channel-logos/blob/main/countries/india/star-movies-hd-in.png?raw=true" group-title="World TV", Star Movies HD
-http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=282639&extension=ts&play_token=7UcrlJRobS
+http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=1112131&extension=ts&play_token=EbwX4MPowm
  
 #EXTINF:-1 tvg-id="Star.Movies.Select.HD.in" tvg-logo="https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png" group-title="World TV", Star Movies Select HD
 http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=155729&extension=ts&play_token=fjcDk4Z0gE
@@ -1356,7 +1356,7 @@ http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=155729&exte
 https://ott.djdoolky76.io/api/streams/6/manifest.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIsInN0cmVhbVRva2VuIjoiOGVkOTY4MTIzODE2ZDQyY2U0Y2I5Y2E0YjBkNTI2ZTRlNDFmMDViZTY5MmE1ZjBjNTE3MjU1MjAwNTE3NWQ5OSIsImlhdCI6MTc4ODAxNTcxNCwiZXhwIjoxNzkwNTUzNTk5fQ.g4Cbic93tY4CjwC7cjqasTjVsJWy-lDk4M_X6R0j6o0
 
 #EXTINF:-1 tvg-id="63514" tvg-name="National Geographic HD" tvg-logo="https://img.logo-cdn.cc/nationalgeographic.png" group-title="World TV", National Geographic HD
-http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=155733&extension=ts&play_token=mySvsLxmR 
+http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=155772&extension=ts&play_token=4BJUuLCPO6
 
 #EXTINF:-1 tvg-id="63481" tvg-name="Nat Geo Wild HD" tvg-logo="https://img.logo-cdn.cc/natgeowild.png" group-title="World TV", Nat Geo Wild HD
 http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=155741&extension=ts&play_token=D1kt2HJfc9
