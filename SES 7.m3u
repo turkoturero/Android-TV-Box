@@ -1344,10 +1344,10 @@ https://abslive.akamaized.net/dash/live/2027618/euronews/manifest.mpd
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/403/403.mpd
 
 #EXTINF:-1 tvg-logo="https://cdn.iyad.space/sony-pix.webp" group-title="World TV", Sony Pix HD
-http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=1116481&extension=ts&play_token=DkSTzgyiJh
+http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=156004&extension=ts&play_token=j4O6tNB2qw
 
 #EXTINF:-1 tvg-id="Star.Movies.in" tvg-logo="https://github.com/djdoolky76/tv-channel-logos/blob/main/countries/india/star-movies-hd-in.png?raw=true" group-title="World TV", Star Movies HD
-http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=1112131&extension=ts&play_token=EbwX4MPowm
+http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=155727&extension=ts&play_token=7EkIBpEpvW
  
 #EXTINF:-1 tvg-id="Star.Movies.Select.HD.in" tvg-logo="https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png" group-title="World TV", Star Movies Select HD
 http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:C4:10:6F&stream=155729&extension=ts&play_token=fjcDk4Z0gE
